@@ -1,0 +1,17 @@
+backend:
+  name: github
+  repo: YOUR_USERNAME/YOUR_REPO
+  branch: main
+
+media_folder: "assets/uploads"
+
+collections:
+  - name: "site"
+    label: "Site Content"
+    files:
+      - file: "content/site.json"
+        label: "Main Content"
+        name: "site"
+        fields:
+          - { name: name, widget: string }
+          - { name: tagline, widget: string }
