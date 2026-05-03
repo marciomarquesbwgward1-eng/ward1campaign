@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: YOUR_USERNAME/YOUR_REPO
+  repo: marciomarquesbwgward1-eng/ward1campaign
   branch: main
 
 media_folder: "assets/uploads"
